@@ -71,7 +71,7 @@ export default function AdminLogin() {
         <div style={styles.demoBox}>
           <div style={styles.demoTitle}>Admin access rule</div>
           <div style={styles.demoLine}>Only accounts with `role: admin` can continue.</div>
-          <div style={styles.demoLine}>Default admin email fallback: `mistryrishi31052004@gmail.com`</div>
+          <div style={styles.demoLine}>Default admin email fallback: `dhpatel1904@gmail.com`</div>
         </div>
 
         <form onSubmit={handleSubmit} style={styles.form}>

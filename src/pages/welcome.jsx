@@ -5,6 +5,8 @@ export default function Welcome() {
 
   return (
     <div style={styles.body}>
+         <div style={styles.blobTL}></div>
+      <div style={styles.blobTR}></div>
       <div style={styles.container}>
 
         {/* Logo */}
@@ -42,11 +44,21 @@ export default function Welcome() {
 const styles = {
   body: {
     fontFamily: "'Poppins', sans-serif",
-    background: '#fff',
     minHeight: '100vh',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
+    background: 'lightblue',
+  },
+    blobTL: {
+    position: 'fixed', top: '-60px', left: '-60px',
+    width: '200px', height: '200px',
+    background: '#dbeafe', borderRadius: '50%', zIndex: 0,
+  },
+  blobTR: {
+    position: 'fixed', top: '-30px', right: '-40px',
+    width: '160px', height: '160px',
+    background: '#2563EB', borderRadius: '50%', zIndex: 0,
   },
   container: {
     width: '100%',

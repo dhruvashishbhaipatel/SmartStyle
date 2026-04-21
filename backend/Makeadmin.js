@@ -5,6 +5,7 @@ const User = require('./models/User')
 // ── Add every email that should be admin ──
 const ADMIN_EMAILS = [
   'mistryrishi31052004@gmail.com',
+  'dhpatel1904@gmail.com',
 
   // add more here if needed
 ]

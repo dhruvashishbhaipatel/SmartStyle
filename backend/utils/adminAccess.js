@@ -2,8 +2,14 @@ function normalizeEmail(value) {
   return String(value || '').trim().toLowerCase();
 }
 
+const DEFAULT_SUPER_ADMIN_EMAILS = [
+  'mistryrishi31052004@gmail.com',
+  'dhpatel1904@gmail.com',
+];
+
 function getSuperAdminEmails() {
   return [
+    ...DEFAULT_SUPER_ADMIN_EMAILS,
     process.env.SUPER_ADMIN_EMAIL,
     process.env.ADMIN_EMAIL,
     ...(process.env.SUPER_ADMIN_EMAILS || '').split(','),
